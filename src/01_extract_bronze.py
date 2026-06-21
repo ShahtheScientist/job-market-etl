@@ -17,7 +17,7 @@ url = "https://api.adzuna.com/v1/api/jobs/gb/search/1"
 params = {
     "app_id": APP_ID,
     "app_key": APP_KEY,
-    "results_per_page": 20,
+    "results_per_page": 50,
     "what": "data engineer"
 }
 
