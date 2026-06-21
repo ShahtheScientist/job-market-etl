@@ -22,4 +22,4 @@ SELECT
     salary_min,
     salary_max
 FROM bronze_jobs
-LIMIT 10;
+LIMIT 1000;
